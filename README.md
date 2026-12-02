@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#503](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/503#issuecomment-7280560673) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-2. 🗣 Commented on [#502](https://github.com/openwallet-foundation-labs/identity-common-ts/issues/502#issuecomment-7278662489) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-3. ℹ️ Labeled issue [#502](https://github.com/openwallet-foundation-labs/identity-common-ts/issues/502) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-4. ❗ Opened issue [#502](https://github.com/openwallet-foundation-labs/identity-common-ts/issues/502) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-5. 🗣 Commented on [#3380](https://github.com/openwallet-foundation/credo-ts/pull/3380#issuecomment-7274916136) in [openwallet-foundation/credo-ts](https://github.com/openwallet-foundation/credo-ts)
+1. 🗣 Commented on [#465](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/465#issuecomment-7341878558) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+2. 🗣 Commented on [#501](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/501#issuecomment-7340609362) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+3. 🎉 Merged PR [#497](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/497) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+4. 🎉 Merged PR [#501](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/501) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+5. 🗣 Commented on [#3391](https://github.com/openwallet-foundation/credo-ts/pull/3391#issuecomment-7317296670) in [openwallet-foundation/credo-ts](https://github.com/openwallet-foundation/credo-ts)
 <!--END_SECTION:activity-->
 
 ---
