@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#2584](https://github.com/openwallet-foundation/credo-ts/issues/2584) in [openwallet-foundation/credo-ts](https://github.com/openwallet-foundation/credo-ts)
-2. 🔒 Closed issue [#2285](https://github.com/openwallet-foundation/credo-ts/issues/2285) in [openwallet-foundation/credo-ts](https://github.com/openwallet-foundation/credo-ts)
-3. 🗣 Commented on [#2584](https://github.com/openwallet-foundation/credo-ts/issues/2584#issuecomment-7372330014) in [openwallet-foundation/credo-ts](https://github.com/openwallet-foundation/credo-ts)
-4. 🗣 Commented on [#465](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/465#issuecomment-7371179563) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-5. 🗣 Commented on [#3172](https://github.com/openwallet-foundation/credo-ts/pull/3172#issuecomment-7354276922) in [openwallet-foundation/credo-ts](https://github.com/openwallet-foundation/credo-ts)
+1. 💪 Opened PR [#523](https://github.com/openwallet-foundation/askar/pull/523) in [openwallet-foundation/askar](https://github.com/openwallet-foundation/askar)
+2. 🔒 Closed issue [#2584](https://github.com/openwallet-foundation/credo-ts/issues/2584) in [openwallet-foundation/credo-ts](https://github.com/openwallet-foundation/credo-ts)
+3. 🔒 Closed issue [#2285](https://github.com/openwallet-foundation/credo-ts/issues/2285) in [openwallet-foundation/credo-ts](https://github.com/openwallet-foundation/credo-ts)
+4. 🗣 Commented on [#2584](https://github.com/openwallet-foundation/credo-ts/issues/2584#issuecomment-7372330014) in [openwallet-foundation/credo-ts](https://github.com/openwallet-foundation/credo-ts)
+5. 🗣 Commented on [#465](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/465#issuecomment-7371179563) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
 <!--END_SECTION:activity-->
 
 ---
