@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#3400](https://github.com/openwallet-foundation/credo-ts/pull/3400) in [openwallet-foundation/credo-ts](https://github.com/openwallet-foundation/credo-ts)
-2. 🚀 Published release [v0.6.0-dev.2](https://github.com/openwallet-foundation/askar/releases/tag/v0.6.0-dev.2) in [openwallet-foundation/askar](https://github.com/openwallet-foundation/askar)
-3. 🎉 Merged PR [#524](https://github.com/openwallet-foundation/askar/pull/524) in [openwallet-foundation/askar](https://github.com/openwallet-foundation/askar)
-4. 💪 Opened PR [#524](https://github.com/openwallet-foundation/askar/pull/524) in [openwallet-foundation/askar](https://github.com/openwallet-foundation/askar)
-5. 🎉 Merged PR [#523](https://github.com/openwallet-foundation/askar/pull/523) in [openwallet-foundation/askar](https://github.com/openwallet-foundation/askar)
+1. 🗣 Commented on [#79](https://github.com/LF-Decentralized-Trust/project-proposals/issues/79#issuecomment-7423596678) in [LF-Decentralized-Trust/project-proposals](https://github.com/LF-Decentralized-Trust/project-proposals)
+2. 🗣 Commented on [#79](https://github.com/LF-Decentralized-Trust/project-proposals/issues/79#issuecomment-7423552798) in [LF-Decentralized-Trust/project-proposals](https://github.com/LF-Decentralized-Trust/project-proposals)
+3. 💪 Opened PR [#3400](https://github.com/openwallet-foundation/credo-ts/pull/3400) in [openwallet-foundation/credo-ts](https://github.com/openwallet-foundation/credo-ts)
+4. 🚀 Published release [v0.6.0-dev.2](https://github.com/openwallet-foundation/askar/releases/tag/v0.6.0-dev.2) in [openwallet-foundation/askar](https://github.com/openwallet-foundation/askar)
+5. 🎉 Merged PR [#524](https://github.com/openwallet-foundation/askar/pull/524) in [openwallet-foundation/askar](https://github.com/openwallet-foundation/askar)
 <!--END_SECTION:activity-->
 
 ---
