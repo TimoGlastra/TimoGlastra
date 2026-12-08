@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#3407](https://github.com/digital-credential-frameworks/credo-ts/pull/3407#issuecomment-7487158138) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
-2. 💪 Opened PR [#3411](https://github.com/digital-credential-frameworks/credo-ts/pull/3411) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
-3. 🗣 Commented on [#123](https://github.com/digital-credential-frameworks/askar-wrapper-javascript/pull/123#issuecomment-7479852678) in [digital-credential-frameworks/askar-wrapper-javascript](https://github.com/digital-credential-frameworks/askar-wrapper-javascript)
-4. 💪 Opened PR [#123](https://github.com/digital-credential-frameworks/askar-wrapper-javascript/pull/123) in [digital-credential-frameworks/askar-wrapper-javascript](https://github.com/digital-credential-frameworks/askar-wrapper-javascript)
-5. 🗣 Commented on [#531](https://github.com/digital-credential-frameworks/askar/pull/531#issuecomment-7479653105) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
+1. 🎉 Merged PR [#36](https://github.com/animo/paradym-sdk-ts/pull/36) in [animo/paradym-sdk-ts](https://github.com/animo/paradym-sdk-ts)
+2. 💪 Opened PR [#36](https://github.com/animo/paradym-sdk-ts/pull/36) in [animo/paradym-sdk-ts](https://github.com/animo/paradym-sdk-ts)
+3. 🗣 Commented on [#3407](https://github.com/digital-credential-frameworks/credo-ts/pull/3407#issuecomment-7487158138) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
+4. 💪 Opened PR [#3411](https://github.com/digital-credential-frameworks/credo-ts/pull/3411) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
+5. 🗣 Commented on [#123](https://github.com/digital-credential-frameworks/askar-wrapper-javascript/pull/123#issuecomment-7479852678) in [digital-credential-frameworks/askar-wrapper-javascript](https://github.com/digital-credential-frameworks/askar-wrapper-javascript)
 <!--END_SECTION:activity-->
 
 ---
