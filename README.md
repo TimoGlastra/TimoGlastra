@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3400](https://github.com/digital-credential-frameworks/credo-ts/pull/3400) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
-2. 🎉 Merged PR [#654](https://github.com/animo/paradym-wallet/pull/654) in [animo/paradym-wallet](https://github.com/animo/paradym-wallet)
-3. 💪 Opened PR [#654](https://github.com/animo/paradym-wallet/pull/654) in [animo/paradym-wallet](https://github.com/animo/paradym-wallet)
-4. 🗣 Commented on [#3417](https://github.com/digital-credential-frameworks/credo-ts/pull/3417#issuecomment-7583880072) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
-5. 🔓 Reopened issue [#2732](https://github.com/digital-credential-frameworks/credo-ts/issues/2732) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
+1. 🎉 Merged PR [#656](https://github.com/animo/paradym-wallet/pull/656) in [animo/paradym-wallet](https://github.com/animo/paradym-wallet)
+2. 💪 Opened PR [#656](https://github.com/animo/paradym-wallet/pull/656) in [animo/paradym-wallet](https://github.com/animo/paradym-wallet)
+3. 🎉 Merged PR [#655](https://github.com/animo/paradym-wallet/pull/655) in [animo/paradym-wallet](https://github.com/animo/paradym-wallet)
+4. 💪 Opened PR [#655](https://github.com/animo/paradym-wallet/pull/655) in [animo/paradym-wallet](https://github.com/animo/paradym-wallet)
+5. 🎉 Merged PR [#3400](https://github.com/digital-credential-frameworks/credo-ts/pull/3400) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
 <!--END_SECTION:activity-->
 
 ---
