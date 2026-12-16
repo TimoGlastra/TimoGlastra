@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#123](https://github.com/digital-credential-frameworks/askar-wrapper-javascript/pull/123) in [digital-credential-frameworks/askar-wrapper-javascript](https://github.com/digital-credential-frameworks/askar-wrapper-javascript)
-2. 🎉 Merged PR [#531](https://github.com/digital-credential-frameworks/askar/pull/531) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
-3. 🎉 Merged PR [#661](https://github.com/animo/paradym-wallet/pull/661) in [animo/paradym-wallet](https://github.com/animo/paradym-wallet)
-4. 💪 Opened PR [#661](https://github.com/animo/paradym-wallet/pull/661) in [animo/paradym-wallet](https://github.com/animo/paradym-wallet)
-5. 🎉 Merged PR [#15](https://github.com/animo/expo-digital-credentials-api/pull/15) in [animo/expo-digital-credentials-api](https://github.com/animo/expo-digital-credentials-api)
+1. 🎉 Merged PR [#124](https://github.com/digital-credential-frameworks/askar-wrapper-javascript/pull/124) in [digital-credential-frameworks/askar-wrapper-javascript](https://github.com/digital-credential-frameworks/askar-wrapper-javascript)
+2. 🎉 Merged PR [#539](https://github.com/digital-credential-frameworks/askar/pull/539) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
+3. 🎉 Merged PR [#537](https://github.com/digital-credential-frameworks/askar/pull/537) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
+4. 💪 Opened PR [#539](https://github.com/digital-credential-frameworks/askar/pull/539) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
+5. 🎉 Merged PR [#538](https://github.com/digital-credential-frameworks/askar/pull/538) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
 <!--END_SECTION:activity-->
 
 ---
