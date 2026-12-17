@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#3434](https://github.com/digital-credential-frameworks/credo-ts/pull/3434#issuecomment-7802677355) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
-2. 🗣 Commented on [#3435](https://github.com/digital-credential-frameworks/credo-ts/pull/3435#issuecomment-7802641376) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
-3. 🎉 Merged PR [#125](https://github.com/digital-credential-frameworks/askar-wrapper-javascript/pull/125) in [digital-credential-frameworks/askar-wrapper-javascript](https://github.com/digital-credential-frameworks/askar-wrapper-javascript)
-4. 🎉 Merged PR [#124](https://github.com/digital-credential-frameworks/askar-wrapper-javascript/pull/124) in [digital-credential-frameworks/askar-wrapper-javascript](https://github.com/digital-credential-frameworks/askar-wrapper-javascript)
-5. 🎉 Merged PR [#539](https://github.com/digital-credential-frameworks/askar/pull/539) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
+1. 💪 Opened PR [#541](https://github.com/digital-credential-frameworks/askar/pull/541) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
+2. 💪 Opened PR [#127](https://github.com/digital-credential-frameworks/askar-wrapper-javascript/pull/127) in [digital-credential-frameworks/askar-wrapper-javascript](https://github.com/digital-credential-frameworks/askar-wrapper-javascript)
+3. 🗣 Commented on [#3453](https://github.com/digital-credential-frameworks/credo-ts/pull/3453#issuecomment-7805509740) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
+4. 💪 Opened PR [#126](https://github.com/digital-credential-frameworks/askar-wrapper-javascript/pull/126) in [digital-credential-frameworks/askar-wrapper-javascript](https://github.com/digital-credential-frameworks/askar-wrapper-javascript)
+5. 💪 Opened PR [#3455](https://github.com/digital-credential-frameworks/credo-ts/pull/3455) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
 <!--END_SECTION:activity-->
 
 ---
