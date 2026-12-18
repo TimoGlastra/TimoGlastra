@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v0.6.1](https://github.com/digital-credential-frameworks/askar/releases/tag/v0.6.1) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
-2. 🎉 Merged PR [#543](https://github.com/digital-credential-frameworks/askar/pull/543) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
-3. 🎉 Merged PR [#126](https://github.com/digital-credential-frameworks/askar-wrapper-javascript/pull/126) in [digital-credential-frameworks/askar-wrapper-javascript](https://github.com/digital-credential-frameworks/askar-wrapper-javascript)
-4. 💪 Opened PR [#543](https://github.com/digital-credential-frameworks/askar/pull/543) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
-5. 🎉 Merged PR [#541](https://github.com/digital-credential-frameworks/askar/pull/541) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
+1. 🗣 Commented on [#3460](https://github.com/digital-credential-frameworks/credo-ts/pull/3460#issuecomment-7853295538) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
+2. 🎉 Merged PR [#127](https://github.com/digital-credential-frameworks/askar-wrapper-javascript/pull/127) in [digital-credential-frameworks/askar-wrapper-javascript](https://github.com/digital-credential-frameworks/askar-wrapper-javascript)
+3. 🚀 Published release [v0.6.1](https://github.com/digital-credential-frameworks/askar/releases/tag/v0.6.1) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
+4. 🎉 Merged PR [#543](https://github.com/digital-credential-frameworks/askar/pull/543) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
+5. 🎉 Merged PR [#126](https://github.com/digital-credential-frameworks/askar-wrapper-javascript/pull/126) in [digital-credential-frameworks/askar-wrapper-javascript](https://github.com/digital-credential-frameworks/askar-wrapper-javascript)
 <!--END_SECTION:activity-->
 
 ---
