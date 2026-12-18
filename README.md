@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#542](https://github.com/digital-credential-frameworks/askar/pull/542) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
-2. 🗣 Commented on [#541](https://github.com/digital-credential-frameworks/askar/pull/541#issuecomment-7840428970) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
-3. 🎉 Merged PR [#16](https://github.com/animo/expo-digital-credentials-api/pull/16) in [animo/expo-digital-credentials-api](https://github.com/animo/expo-digital-credentials-api)
-4. 💪 Opened PR [#16](https://github.com/animo/expo-digital-credentials-api/pull/16) in [animo/expo-digital-credentials-api](https://github.com/animo/expo-digital-credentials-api)
-5. 💪 Opened PR [#541](https://github.com/digital-credential-frameworks/askar/pull/541) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
+1. 🚀 Published release [v0.6.1](https://github.com/digital-credential-frameworks/askar/releases/tag/v0.6.1) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
+2. 🎉 Merged PR [#543](https://github.com/digital-credential-frameworks/askar/pull/543) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
+3. 🎉 Merged PR [#126](https://github.com/digital-credential-frameworks/askar-wrapper-javascript/pull/126) in [digital-credential-frameworks/askar-wrapper-javascript](https://github.com/digital-credential-frameworks/askar-wrapper-javascript)
+4. 💪 Opened PR [#543](https://github.com/digital-credential-frameworks/askar/pull/543) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
+5. 🎉 Merged PR [#541](https://github.com/digital-credential-frameworks/askar/pull/541) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
 <!--END_SECTION:activity-->
 
 ---
