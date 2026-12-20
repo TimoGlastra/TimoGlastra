@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#538](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/538) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-2. 💪 Opened PR [#56](https://github.com/anoncreds/anoncreds-wrapper-javascript/pull/56) in [anoncreds/anoncreds-wrapper-javascript](https://github.com/anoncreds/anoncreds-wrapper-javascript)
-3. 💪 Opened PR [#323](https://github.com/digital-credential-frameworks/credo-ts-ext/pull/323) in [digital-credential-frameworks/credo-ts-ext](https://github.com/digital-credential-frameworks/credo-ts-ext)
-4. 🎉 Merged PR [#322](https://github.com/digital-credential-frameworks/credo-ts-ext/pull/322) in [digital-credential-frameworks/credo-ts-ext](https://github.com/digital-credential-frameworks/credo-ts-ext)
-5. 💪 Opened PR [#322](https://github.com/digital-credential-frameworks/credo-ts-ext/pull/322) in [digital-credential-frameworks/credo-ts-ext](https://github.com/digital-credential-frameworks/credo-ts-ext)
+1. 🎉 Merged PR [#56](https://github.com/anoncreds/anoncreds-wrapper-javascript/pull/56) in [anoncreds/anoncreds-wrapper-javascript](https://github.com/anoncreds/anoncreds-wrapper-javascript)
+2. 🎉 Merged PR [#128](https://github.com/digital-credential-frameworks/askar-wrapper-javascript/pull/128) in [digital-credential-frameworks/askar-wrapper-javascript](https://github.com/digital-credential-frameworks/askar-wrapper-javascript)
+3. 💪 Opened PR [#538](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/538) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+4. 💪 Opened PR [#56](https://github.com/anoncreds/anoncreds-wrapper-javascript/pull/56) in [anoncreds/anoncreds-wrapper-javascript](https://github.com/anoncreds/anoncreds-wrapper-javascript)
+5. 💪 Opened PR [#323](https://github.com/digital-credential-frameworks/credo-ts-ext/pull/323) in [digital-credential-frameworks/credo-ts-ext](https://github.com/digital-credential-frameworks/credo-ts-ext)
 <!--END_SECTION:activity-->
 
 ---
