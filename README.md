@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#538](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/538) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-2. 🎉 Merged PR [#56](https://github.com/anoncreds/anoncreds-wrapper-javascript/pull/56) in [anoncreds/anoncreds-wrapper-javascript](https://github.com/anoncreds/anoncreds-wrapper-javascript)
-3. 🎉 Merged PR [#128](https://github.com/digital-credential-frameworks/askar-wrapper-javascript/pull/128) in [digital-credential-frameworks/askar-wrapper-javascript](https://github.com/digital-credential-frameworks/askar-wrapper-javascript)
-4. 💪 Opened PR [#538](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/538) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-5. 💪 Opened PR [#56](https://github.com/anoncreds/anoncreds-wrapper-javascript/pull/56) in [anoncreds/anoncreds-wrapper-javascript](https://github.com/anoncreds/anoncreds-wrapper-javascript)
+1. 🎉 Merged PR [#3453](https://github.com/digital-credential-frameworks/credo-ts/pull/3453) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
+2. 🔒 Closed issue [#535](https://github.com/openwallet-foundation-labs/identity-common-ts/issues/535) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+3. 🎉 Merged PR [#546](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/546) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+4. 🎉 Merged PR [#549](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/549) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+5. 🎉 Merged PR [#547](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/547) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
 <!--END_SECTION:activity-->
 
 ---
