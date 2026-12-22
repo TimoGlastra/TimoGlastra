@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#557](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/557) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-2. 💪 Opened PR [#556](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/556) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-3. 💪 Opened PR [#555](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/555) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-4. 💪 Opened PR [#554](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/554) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-5. 💪 Opened PR [#553](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/553) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+1. 🎉 Merged PR [#556](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/556) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+2. 🎉 Merged PR [#557](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/557) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+3. 🎉 Merged PR [#553](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/553) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+4. 🎉 Merged PR [#550](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/550) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+5. 🎉 Merged PR [#555](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/555) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
 <!--END_SECTION:activity-->
 
 ---
