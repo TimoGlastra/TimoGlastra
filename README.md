@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#666](https://github.com/animo/paradym-wallet/pull/666) in [animo/paradym-wallet](https://github.com/animo/paradym-wallet)
-2. 💪 Opened PR [#666](https://github.com/animo/paradym-wallet/pull/666) in [animo/paradym-wallet](https://github.com/animo/paradym-wallet)
-3. 💪 Opened PR [#550](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/550) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-4. 🎉 Merged PR [#3453](https://github.com/digital-credential-frameworks/credo-ts/pull/3453) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
-5. 🔒 Closed issue [#535](https://github.com/openwallet-foundation-labs/identity-common-ts/issues/535) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+1. 💪 Opened PR [#557](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/557) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+2. 💪 Opened PR [#556](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/556) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+3. 💪 Opened PR [#555](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/555) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+4. 💪 Opened PR [#554](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/554) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+5. 💪 Opened PR [#553](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/553) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
 <!--END_SECTION:activity-->
 
 ---
