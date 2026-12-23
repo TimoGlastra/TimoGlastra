@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#556](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/556) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-2. 🎉 Merged PR [#557](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/557) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-3. 🎉 Merged PR [#553](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/553) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-4. 🎉 Merged PR [#550](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/550) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-5. 🎉 Merged PR [#555](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/555) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+1. 🗣 Commented on [#3356](https://github.com/digital-credential-frameworks/credo-ts/pull/3356#issuecomment-7989736036) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
+2. 💪 Opened PR [#563](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/563) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+3. 🗣 Commented on [#3469](https://github.com/digital-credential-frameworks/credo-ts/pull/3469#issuecomment-7989283880) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
+4. ℹ️ Labeled issue [#562](https://github.com/openwallet-foundation-labs/identity-common-ts/issues/562) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+5. ❗ Opened issue [#562](https://github.com/openwallet-foundation-labs/identity-common-ts/issues/562) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
 <!--END_SECTION:activity-->
 
 ---
