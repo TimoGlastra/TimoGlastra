@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#577](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/577) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-2. 💪 Opened PR [#577](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/577) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-3. 💪 Opened PR [#576](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/576) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-4. 🔒 Closed issue [#222](https://github.com/openwallet-foundation-labs/identity-common-ts/issues/222) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-5. 🔒 Closed issue [#229](https://github.com/openwallet-foundation-labs/identity-common-ts/issues/229) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+1. 🗣 Commented on [#218](https://github.com/openwallet-foundation-labs/identity-common-ts/issues/218#issuecomment-8026881272) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+2. ❌ Closed PR [#577](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/577) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+3. 💪 Opened PR [#577](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/577) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+4. 💪 Opened PR [#576](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/576) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+5. 🔒 Closed issue [#222](https://github.com/openwallet-foundation-labs/identity-common-ts/issues/222) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
 <!--END_SECTION:activity-->
 
 ---
