@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#169](https://github.com/PeculiarVentures/x509/pull/169) in [PeculiarVentures/x509](https://github.com/PeculiarVentures/x509)
-2. 🎉 Merged PR [#576](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/576) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-3. 🎉 Merged PR [#570](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/570) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-4. 🎉 Merged PR [#566](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/566) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-5. 🎉 Merged PR [#565](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/565) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+1. 🗣 Commented on [#578](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/578#issuecomment-8220819704) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+2. 🔒 Closed issue [#3401](https://github.com/digital-credential-frameworks/credo-ts/issues/3401) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
+3. 🎉 Merged PR [#169](https://github.com/PeculiarVentures/x509/pull/169) in [PeculiarVentures/x509](https://github.com/PeculiarVentures/x509)
+4. 🎉 Merged PR [#576](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/576) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+5. 🎉 Merged PR [#570](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/570) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
 <!--END_SECTION:activity-->
 
 ---
