@@ -16,11 +16,11 @@ Github language stats
 <h3>Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#578](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/578#issuecomment-8220819704) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-2. 🔒 Closed issue [#3401](https://github.com/digital-credential-frameworks/credo-ts/issues/3401) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
-3. 🎉 Merged PR [#169](https://github.com/PeculiarVentures/x509/pull/169) in [PeculiarVentures/x509](https://github.com/PeculiarVentures/x509)
-4. 🎉 Merged PR [#576](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/576) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
-5. 🎉 Merged PR [#570](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/570) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+1. 🗣 Commented on [#10](https://github.com/digital-credential-frameworks/askar/issues/10#issuecomment-8254818347) in [digital-credential-frameworks/askar](https://github.com/digital-credential-frameworks/askar)
+2. 🔒 Closed issue [#3484](https://github.com/digital-credential-frameworks/credo-ts/issues/3484) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
+3. 🗣 Commented on [#591](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/591#issuecomment-8254766095) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
+4. 🗣 Commented on [#3484](https://github.com/digital-credential-frameworks/credo-ts/issues/3484#issuecomment-8254718787) in [digital-credential-frameworks/credo-ts](https://github.com/digital-credential-frameworks/credo-ts)
+5. 🗣 Commented on [#578](https://github.com/openwallet-foundation-labs/identity-common-ts/pull/578#issuecomment-8220819704) in [openwallet-foundation-labs/identity-common-ts](https://github.com/openwallet-foundation-labs/identity-common-ts)
 <!--END_SECTION:activity-->
 
 ---
